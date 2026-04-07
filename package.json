@@ -1,0 +1,35 @@
+{
+  "name": "git-todo-scan",
+  "version": "1.0.0",
+  "description": "Scan your codebase for TODO/FIXME/HACK comments with git blame age and staleness warnings",
+  "main": "dist/index.js",
+  "bin": {
+    "git-todo": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "todo",
+    "fixme",
+    "hack",
+    "git-blame",
+    "cli",
+    "code-quality",
+    "tech-debt"
+  ],
+  "author": "mivirize",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.8.0",
+    "vitest": "^3.1.0"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
