@@ -65,13 +65,13 @@ src/db.ts
 
 ## Options
 
-| Flag | Default | Description |
-|------|---------|-------------|
-| `--stale <days>` | `30` | Flag items older than N days |
-| `--json` | `false` | Output as JSON |
-| `--no-blame` | `false` | Skip git blame (faster) |
-| `--tags <list>` | `TODO,FIXME,HACK,XXX` | Comma-separated tags to scan |
-| `--help` | | Show help |
+| Flag             | Default               | Description                  |
+| ---------------- | --------------------- | ---------------------------- |
+| `--stale <days>` | `30`                  | Flag items older than N days |
+| `--json`         | `false`               | Output as JSON               |
+| `--no-blame`     | `false`               | Skip git blame (faster)      |
+| `--tags <list>`  | `TODO,FIXME,HACK,XXX` | Comma-separated tags to scan |
+| `--help`         |                       | Show help                    |
 
 ## Supported Languages
 

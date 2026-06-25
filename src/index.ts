@@ -1,11 +1,11 @@
 #!/usr/bin/env node
 
-import { scanTodos } from "./scanner.js";
-import { formatResults } from "./formatter.js";
-import { parseArgs } from "./args.js";
+import { scanTodos } from './scanner.js'
+import { formatResults } from './formatter.js'
+import { parseArgs } from './args.js'
 
 async function main(): Promise<void> {
-  const args = parseArgs(process.argv.slice(2));
+  const args = parseArgs(process.argv.slice(2))
 
   if (args.help) {
     console.log(`
@@ -19,22 +19,22 @@ Options:
   --no-blame       Skip git blame (faster, no age info)
   --tags <list>    Comma-separated tags (default: TODO,FIXME,HACK,XXX)
   --help           Show this help
-`);
-    process.exit(0);
+`)
+    process.exit(0)
   }
 
   try {
-    const results = await scanTodos(args);
-    const output = formatResults(results, args);
-    console.log(output);
+    const results = await scanTodos(args)
+    const output = formatResults(results, args)
+    console.log(output)
 
-    const staleCount = results.filter((r) => r.isStale).length;
-    process.exit(staleCount > 0 ? 1 : 0);
+    const staleCount = results.filter((r) => r.isStale).length
+    process.exit(staleCount > 0 ? 1 : 0)
   } catch (error) {
-    const message = error instanceof Error ? error.message : String(error);
-    console.error(`Error: ${message}`);
-    process.exit(2);
+    const message = error instanceof Error ? error.message : String(error)
+    console.error(`Error: ${message}`)
+    process.exit(2)
   }
 }
 
-main();
+main()
